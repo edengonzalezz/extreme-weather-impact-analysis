@@ -35,7 +35,8 @@ Data was placed in the `.gitignore` folder due to large size.
 
 ### Data access
 
-VIIRS data was provided through NASA's Level-1 and Atmospheric Archive & Distribution System Distributed Active Archive Center ([LAADS DAAC](https://ladsweb.modaps.eosdis.nasa.gov)). This satellite captures images of Earth day and night by using 22 different channels of light, of which are able to detect city lights. 
+VIIRS data was provided through NASA's Level-1 and Atmospheric Archive & Distribution System Distributed Active Archive Center ([LAADS DAAC](https://ladsweb.modaps.eosdis.nasa.gov)). This sensor is onboard the Suomi satellite and captures images of Earth day and night by using 22 different channels of light, of which are able to detect city lights. 
+
 
 Road and building data come from [OpenStreetMap](https://planet.openstreetmap.org/) and was retrieved using [Geofrabrik's download sites](https://download.geofabrik.de/).
 

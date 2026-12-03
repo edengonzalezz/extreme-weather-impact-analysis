@@ -56,6 +56,9 @@ feb7 <- st_mosaic(feb7a, feb7b)
 feb16 <- st_mosaic(feb16a, feb16b)
 ```
 
+```{r}
+plot(feb7)
+```
 # Set of maps comparing night light intensities before and after the first two storms
 ```{r}
 # Coordinates for houston area polygon
@@ -229,3 +232,10 @@ tm_layout(frame.lwd = 0.4)
 
 
 It appears that homes more to the east were impacted by power outages compared to the west. However, this may be an artifact of cloud cover. Satllite imagery is heavily impacted by atmospheric conditions. Storms are the product of atmospheric disturbances. Clouds in particular, even wind, can influence the quality of the satllite image. When looking at the light intensity on February 7, values do not exceed 9000 nW cm<sup>-2</sup> sr<sup>-1</sup>. However, the light intensity data for February 17 shows that values more tha 60000 nW cm<sup>-2</sup> sr<sup>-1</sup>. It is likely that the presence of cloud cover and strong winds impacted the values that the VIIRS data delivered. Further atmospheric corrections would ease their influence on the analysis, however that is beyond the course materials. 
+
+
+
+
+```{r}
+
+```
